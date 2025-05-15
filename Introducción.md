@@ -1,4 +1,4 @@
-Bienvenido a la wiki del proyecto. Aquí se explicarán más detalles acerca del funcionamiento del guión postinstalación. Ésta consta de un fichero principal desde el cual se llevarán a cabo tres tareas principales:
+El funcionamiento de este guión de postinstalación se contenctra en un fichero principal, el cual llevarán a cabo tres tareas principales:
 
 - *Comprobación del usuario*. Si el usuario que ejecute el guión es el superusuario (*root*), se termina el proceso.
 - *Actualización de los repositorios*. Se actualizan los repositorios locales con los remotos.
